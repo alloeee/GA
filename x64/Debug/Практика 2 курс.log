@@ -1,0 +1,9 @@
+﻿  Практика 2 курс.cpp
+C:\Users\Artem\source\repos\Практика 2 курс\Практика 2 курс\Практика 2 курс.cpp(28,13): warning C4244: =: преобразование "double" в "int", возможна потеря данных
+C:\Users\Artem\source\repos\Практика 2 курс\Практика 2 курс\Практика 2 курс.cpp(130,57): warning C4267: аргумент: преобразование из "size_t" в "_Ty"; возможна потеря данных
+C:\Users\Artem\source\repos\Практика 2 курс\Практика 2 курс\Практика 2 курс.cpp(130,57): warning C4267:         with
+C:\Users\Artem\source\repos\Практика 2 курс\Практика 2 курс\Практика 2 курс.cpp(130,57): warning C4267:         [
+C:\Users\Artem\source\repos\Практика 2 курс\Практика 2 курс\Практика 2 курс.cpp(130,57): warning C4267:             _Ty=int
+C:\Users\Artem\source\repos\Практика 2 курс\Практика 2 курс\Практика 2 курс.cpp(130,57): warning C4267:         ]
+C:\Users\Artem\source\repos\Практика 2 курс\Практика 2 курс\Практика 2 курс.cpp(202,21): warning C4244: инициализация: преобразование "double" в "int", возможна потеря данных
+  Практика 2 курс.vcxproj -> C:\Users\Artem\source\repos\Практика 2 курс\x64\Debug\Практика 2 курс.exe
